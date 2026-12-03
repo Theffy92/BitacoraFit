@@ -90,4 +90,9 @@ a choice or leave a question open.
 
 ## Implementation follow-ups
 
-Issue #72 calls for separate implementation follow-ups for onboarding, writing and editing journal entries, exploring patterns, and the AI reflection guide. They have not been created as part of this documentation change.
+Track the design as separate implementation tasks:
+
+- [Implement journal onboarding (#73)](https://github.com/Theffy92/BitacoraFit/issues/73)
+- [Implement writing and editing journal entries (#74)](https://github.com/Theffy92/BitacoraFit/issues/74)
+- [Implement the optional AI reflection guide (#75)](https://github.com/Theffy92/BitacoraFit/issues/75)
+- [Implement journal history and pattern exploration (#76)](https://github.com/Theffy92/BitacoraFit/issues/76)
