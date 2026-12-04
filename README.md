@@ -221,3 +221,4 @@ The current repository contains the initial Django web implementation. The React
 ## Documentation
 
 - [Django backend baseline](docs/development/backend-baseline.md)
+- [Mobile journal design boards and decisions](docs/design/mobile-journal/README.md)
